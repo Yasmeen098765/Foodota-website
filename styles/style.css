@@ -3727,6 +3727,7 @@ footer>div h6 {
 
     .spec-offer .container>div:nth-of-type(1) img:nth-of-type(1) {
         width: 74%;
+        min-height: 360px;
     }
 
     .cart-btn {
@@ -4878,6 +4879,7 @@ footer>div h6 {
 
     .spec-offer .container>div:nth-of-type(1) img:nth-of-type(1) {
         width: 90%;
+        min-height: 350px;
     }
 
     .cart {
@@ -5238,6 +5240,7 @@ footer>div h6 {
 
     .spec-offer .container>div:nth-of-type(1) img:nth-of-type(1) {
         width: 100%;
+        min-height: 350px;
     }
 
     .spec-offer .container>div:nth-of-type(1) {
@@ -6506,7 +6509,7 @@ footer>div h6 {
 
     .spec-offer .container>div:nth-of-type(1) img:nth-of-type(1) {
         width: 100%;
-        /* height: 300px; */
+        min-height: 300px;
     }
 
     .spec-offer .container>div:nth-of-type(1) {
@@ -7212,7 +7215,7 @@ footer>div h6 {
 
     .spec-offer .container>div:nth-of-type(1) img:nth-of-type(1) {
         width: 100%;
-        height: 290px;
+        min-height: 290px;
     }
 
     .spec-offer .container>div:nth-of-type(1)>div .meta h5 {
